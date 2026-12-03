@@ -1,3 +1,17 @@
+# 🌐 Ionscale — Servidor de coordenação
+
+![Tecnologia](https://img.shields.io/badge/Tecnologia-Tailscale-blue) ![Contexto](https://img.shields.io/badge/Contexto-Beta-orange) ![Resumo](https://img.shields.io/badge/Resumo-PT--BR-yellow)
+
+## 🎯 Visão geral
+
+Alternativa open source para o servidor de controle Tailscale. A documentação original identifica o projeto como beta.
+
+> Apresentação complementar em português. A documentação original, seus créditos e referências estão preservados abaixo. Os procedimentos de instalação não foram revalidados nesta revisão documental.
+
+---
+
+## 📚 Documentação original
+
 # ionscale
 
 > **Note**:
